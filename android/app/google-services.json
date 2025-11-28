@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "760983646847",
+    "project_id": "inspire-me-now-f84c3",
+    "storage_bucket": "inspire-me-now-f84c3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:760983646847:android:903880426d9e274ec9c54a",
+        "android_client_info": {
+          "package_name": "com.inspire_me_now.culinajohn"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMlGnW8XkSoa-k5guk5WQKyHjgtmCV6R4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
